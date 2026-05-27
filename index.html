@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============ SEO META TAGS (FILL IN) ============ -->
+<title>Cash & Carry | Premium Clothing Store – Chennai</title>
+<meta name="description" content="Cash & Carry – Chennai's most loved clothing store at Washermanpet. Shop kids wear, women's dresses, branded items & export surplus at unbeatable prices.">
+<meta name="keywords" content="clothing store chennai, kids clothes washermanpet, export surplus clothes, branded clothes chennai, Cash and Carry Chennai">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Cash & Carry | Premium Clothing Store – Chennai">
+<meta property="og:description" content="4.5★ rated clothing store in Chennai. Kids wear, dresses, branded items & export surplus.">
+<meta property="og:type" content="website">
+<!-- <meta property="og:image" content="YOUR_IMAGE_URL_HERE"> -->
+<!-- <meta property="og:url" content="YOUR_WEBSITE_URL_HERE"> -->
+<!-- ============ END SEO META TAGS ============ -->
+
+<!-- ============ CRM / ANALYTICS (PASTE YOUR CODES HERE) ============ -->
+<!-- Google Analytics GA4: Replace G-XXXXXXXX -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXX"></script> -->
+<!-- Meta Pixel: Paste your Facebook Pixel code here -->
+<!-- HubSpot CRM: Paste embed code here -->
+<!-- ============ END CRM / ANALYTICS ============ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #F0D898;
+    --dark: #1A1208;
+    --cream: #FAF6EE;
+    --mid: #5C4A2A;
+    --text: #2E2212;
+    --muted: #8A7A60;
+    --white: #FFFFFF;
+    --card-bg: #FFFDF7;
+    --border: rgba(201,168,76,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ===== NAVIGATION ===== */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 999;
+    background: rgba(26,18,8,0.97);
+    backdrop-filter: blur(12px);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 68px;
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--gold);
+    letter-spacing: 1px;
+    text-decoration: none;
+  }
+
+  .logo span { color: var(--white); font-size: 0.75rem; display: block; letter-spacing: 4px; font-family: 'DM Sans'; font-weight: 300; margin-top: -4px; }
+
+  .nav-links {
+    display: flex; gap: 2.5rem; list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.88rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    cursor: pointer;
+  }
+
+  .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+
+  .nav-cta {
+    background: var(--gold);
+    color: var(--dark) !important;
+    padding: 8px 20px;
+    border-radius: 2px;
+    font-weight: 500 !important;
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column; gap: 5px; cursor: pointer;
+  }
+  .hamburger span { width: 24px; height: 2px; background: var(--gold); display: block; }
+
+  /* ===== PAGES ===== */
+  .page { display: none; padding-top: 68px; min-height: 100vh; }
+  .page.active { display: block; }
+
+  /* ===== HOME PAGE ===== */
+  .hero {
+    min-height: calc(100vh - 68px);
+    background: linear-gradient(135deg, #1A1208 0%, #2E200A 50%, #1A1208 100%);
+    display: flex; align-items: center;
+    position: relative; overflow: hidden;
+    padding: 4rem 5%;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .hero-content { position: relative; max-width: 600px; animation: fadeUp 0.9s ease; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    font-size: 0.78rem; letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 16px; border-radius: 2px;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-badge .star { color: var(--gold); font-size: 1rem; }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero h1 em { color: var(--gold); font-style: italic; }
+
+  .hero p {
+    color: rgba(255,255,255,0.6);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+    max-width: 480px;
+  }
+
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+    padding: 14px 32px;
+    border: none; cursor: pointer;
+    font-family: 'DM Sans';
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    padding: 14px 32px;
+    border: 1px solid rgba(255,255,255,0.3);
+    cursor: pointer;
+    font-family: 'DM Sans';
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-stats {
+    display: flex; gap: 3rem;
+    margin-top: 4rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; color: var(--gold);
+  }
+
+  .stat-lbl {
+    font-size: 0.78rem; color: rgba(255,255,255,0.5);
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+
+  .hero-image {
+    position: absolute; right: 0; top: 0; bottom: 0;
+    width: 45%;
+    background: linear-gradient(to left, rgba(26,18,8,0), rgba(26,18,8,1) 70%),
+                linear-gradient(to bottom, #2A1A06, #3D2810);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-image-placeholder {
+    width: 280px; height: 380px;
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    color: rgba(201,168,76,0.5);
+    font-size: 0.8rem; letter-spacing: 2px;
+    text-transform: uppercase; gap: 12px;
+    border-radius: 4px;
+  }
+
+  .hero-image-placeholder .img-icon { font-size: 3rem; opacity: 0.4; }
+
+  /* CATEGORIES */
+  .categories {
+    padding: 5rem 5%;
+    background: var(--cream);
+  }
+
+  .section-label {
+    font-size: 0.75rem; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .section-sub {
+    color: var(--muted);
+    font-size: 1rem; max-width: 500px;
+    margin-bottom: 3rem; line-height: 1.7;
+  }
+
+  .cat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .cat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2rem 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative; overflow: hidden;
+  }
+
+  .cat-card::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+  }
+
+  .cat-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+  .cat-card:hover::after { transform: scaleX(1); }
+
+  .cat-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+  .cat-name { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--dark); margin-bottom: 0.4rem; }
+  .cat-count { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+
+  /* FEATURES */
+  .features {
+    background: var(--dark);
+    padding: 4rem 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+  }
+
+  .feature {
+    text-align: center; padding: 1.5rem;
+  }
+
+  .feature-icon {
+    width: 56px; height: 56px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.4rem;
+  }
+
+  .feature h4 { color: var(--white); font-size: 1rem; margin-bottom: 0.4rem; }
+  .feature p { color: rgba(255,255,255,0.45); font-size: 0.85rem; line-height: 1.6; }
+
+  /* REVIEWS */
+  .reviews {
+    padding: 5rem 5%;
+    background: var(--cream);
+  }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem; margin-top: 2rem;
+  }
+
+  .review-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1.8rem;
+  }
+
+  .stars { color: var(--gold); font-size: 1rem; margin-bottom: 0.8rem; }
+  .review-text { font-size: 0.9rem; line-height: 1.7; color: var(--mid); margin-bottom: 1rem; font-style: italic; }
+  .reviewer { font-size: 0.82rem; font-weight: 500; color: var(--text); }
+  .reviewer-time { font-size: 0.75rem; color: var(--muted); }
+
+  /* ===== COLLECTIONS PAGE ===== */
+  .collections-hero {
+    background: var(--dark);
+    padding: 4rem 5%;
+    text-align: center;
+  }
+
+  .collections-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--white);
+    margin-bottom: 0.8rem;
+  }
+
+  .collections-hero p { color: rgba(255,255,255,0.55); font-size: 1rem; }
+
+  .filter-bar {
+    padding: 1.5rem 5%;
+    display: flex; gap: 1rem; flex-wrap: wrap;
+    border-bottom: 1px solid var(--border);
+    background: var(--white);
+    position: sticky; top: 68px; z-index: 10;
+  }
+
+  .filter-btn {
+    padding: 8px 20px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--mid);
+    font-family: 'DM Sans';
+    font-size: 0.85rem;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .filter-btn:hover, .filter-btn.active {
+    background: var(--gold);
+    color: var(--dark);
+    border-color: var(--gold);
+  }
+
+  .products-section { padding: 3rem 5%; }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 2rem;
+  }
+
+  .product-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+
+  .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(201,168,76,0.15); }
+
+  .product-img {
+    height: 280px;
+    background: linear-gradient(135deg, #f0e8d5, #e8dcc5);
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+
+  .product-img-placeholder {
+    font-size: 4rem; opacity: 0.4;
+    display: flex; flex-direction: column;
+    align-items: center; gap: 8px;
+  }
+
+  .product-img-placeholder span {
+    font-size: 0.7rem; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--muted);
+    font-family: 'DM Sans';
+  }
+
+  .product-badge {
+    position: absolute; top: 12px; left: 12px;
+    background: var(--gold); color: var(--dark);
+    font-size: 0.72rem; font-weight: 500;
+    padding: 4px 10px; border-radius: 2px;
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+
+  .product-badge.new { background: var(--dark); color: var(--gold); border: 1px solid var(--gold); }
+
+  .product-info { padding: 1.2rem 1.4rem; }
+  .product-cat { font-size: 0.72rem; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.3rem; }
+  .product-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--dark); margin-bottom: 0.5rem; }
+  .product-price { font-size: 1.1rem; font-weight: 500; color: var(--mid); }
+  .product-price .original { text-decoration: line-through; color: var(--muted); font-size: 0.85rem; margin-right: 8px; }
+
+  /* ===== ABOUT PAGE ===== */
+  .about-section {
+    padding: 5rem 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  @media (max-width: 768px) {
+    .about-section { grid-template-columns: 1fr; gap: 3rem; }
+    .hero-image { display: none; }
+    .nav-links { display: none; }
+    .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 68px; left: 0; right: 0; background: rgba(26,18,8,0.98); padding: 2rem; gap: 1.5rem; }
+    .hamburger { display: flex; }
+    .about-section { padding: 3rem 5%; }
+    .hero-stats { flex-wrap: wrap; gap: 1.5rem; }
+  }
+
+  .about-img-block {
+    height: 500px;
+    background: linear-gradient(135deg, #2E200A, #1A1208);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border);
+    color: rgba(201,168,76,0.4);
+    font-size: 4rem;
+    flex-direction: column; gap: 12px;
+    position: relative;
+  }
+
+  .about-img-block span {
+    font-size: 0.8rem; color: rgba(201,168,76,0.4);
+    letter-spacing: 2px; text-transform: uppercase;
+    font-family: 'DM Sans';
+  }
+
+  .about-img-block .corner {
+    position: absolute;
+    width: 40px; height: 40px;
+    border-color: var(--gold); border-style: solid; border-width: 0;
+  }
+
+  .about-img-block .corner.tl { top: -1px; left: -1px; border-top-width: 2px; border-left-width: 2px; }
+  .about-img-block .corner.br { bottom: -1px; right: -1px; border-bottom-width: 2px; border-right-width: 2px; }
+
+  .about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--dark);
+    margin-bottom: 1.2rem;
+    line-height: 1.2;
+  }
+
+  .about-content p {
+    color: var(--muted); font-size: 0.98rem; line-height: 1.8;
+    margin-bottom: 1.2rem;
+  }
+
+  .about-list { list-style: none; margin: 1.5rem 0; }
+  .about-list li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem; color: var(--mid);
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .about-list li::before { content: '◆'; color: var(--gold); font-size: 0.6rem; }
+
+  .team-section {
+    padding: 4rem 5%;
+    background: var(--dark);
+    text-align: center;
+  }
+
+  .team-section .section-title { color: var(--white); }
+  .team-section .section-label { color: var(--gold); }
+  .team-section .section-sub { color: rgba(255,255,255,0.5); margin: 0 auto 3rem; }
+
+  /* ===== CONTACT PAGE ===== */
+  .contact-section {
+    padding: 5rem 5%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+  }
+
+  @media (max-width: 900px) {
+    .contact-section { grid-template-columns: 1fr; gap: 3rem; }
+  }
+
+  .contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem; color: var(--dark);
+    margin-bottom: 1.2rem;
+  }
+
+  .contact-info p { color: var(--muted); line-height: 1.8; margin-bottom: 2rem; }
+
+  .contact-detail {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 1rem 0; border-bottom: 1px solid var(--border);
+  }
+
+  .detail-icon {
+    width: 40px; height: 40px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; flex-shrink: 0;
+  }
+
+  .detail-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+  .detail-val { font-size: 0.95rem; color: var(--dark); font-weight: 500; }
+
+  /* ============ CRM FORM (CONNECT YOUR CRM HERE) ============ */
+  .contact-form {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2.5rem;
+  }
+
+  .form-title { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--dark); margin-bottom: 0.4rem; }
+  .form-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 2rem; }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+
+  .form-group { margin-bottom: 1.2rem; }
+
+  .form-group label {
+    display: block; font-size: 0.78rem;
+    text-transform: uppercase; letter-spacing: 1px;
+    color: var(--muted); margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%; padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 2px; background: var(--cream);
+    font-family: 'DM Sans'; font-size: 0.9rem;
+    color: var(--text);
+    transition: border-color 0.2s;
+    outline: none;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--gold); background: var(--white); }
+  .form-group textarea { height: 110px; resize: vertical; }
+
+  .form-note {
+    font-size: 0.75rem; color: var(--muted);
+    margin-top: 0.8rem; font-style: italic;
+  }
+  /* ============ END CRM FORM ============ */
+
+  /* ===== MAP ===== */
+  .map-section {
+    padding: 0 5% 5rem;
+  }
+
+  .map-embed {
+    width: 100%; height: 350px;
+    border: 1px solid var(--border); border-radius: 4px;
+    overflow: hidden; background: #e8e0d5;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 0.9rem;
+    flex-direction: column; gap: 8px;
+  }
+
+  .map-embed .map-icon { font-size: 2.5rem; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--dark);
+    padding: 4rem 5% 2rem;
+    border-top: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem; margin-bottom: 3rem;
+  }
+
+  @media (max-width: 768px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+
+  .footer-brand .logo { font-size: 1.4rem; }
+  .footer-brand p { color: rgba(255,255,255,0.4); font-size: 0.85rem; line-height: 1.8; margin-top: 1rem; max-width: 260px; }
+
+  .footer-col h5 {
+    color: var(--gold); font-size: 0.75rem;
+    text-transform: uppercase; letter-spacing: 2px;
+    margin-bottom: 1.2rem;
+  }
+
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.6rem; }
+  .footer-col ul li a, .footer-col ul li span {
+    color: rgba(255,255,255,0.45); font-size: 0.85rem;
+    text-decoration: none; cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .footer-col ul li a:hover { color: var(--gold); }
+
+  /* ============ SOCIAL LINKS (CONNECT INSTAGRAM) ============ */
+  .social-links {
+    display: flex; gap: 12px; margin-top: 1.5rem;
+  }
+
+  .social-link {
+    width: 38px; height: 38px;
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none; font-size: 1rem;
+    transition: all 0.2s;
+  }
+
+  .social-link:hover { background: var(--gold); color: var(--dark); border-color: var(--gold); }
+  /* ============ END SOCIAL LINKS ============ */
+
+  .footer-bottom {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+  }
+
+  .footer-bottom p { color: rgba(255,255,255,0.3); font-size: 0.8rem; }
+
+  /* ============ WHATSAPP BUTTON (CONNECT WHATSAPP) ============ -->
+   Replace YOUR_PHONE_NUMBER with actual number e.g. 918056191252 -->
+  ============ */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 30px; right: 30px; z-index: 999;
+    width: 56px; height: 56px;
+    background: #25D366; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none; font-size: 1.6rem;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    transition: all 0.3s;
+    animation: pulse 2.5s infinite;
+  }
+
+  .whatsapp-float:hover { transform: scale(1.1); }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 4px 30px rgba(37,211,102,0.7); }
+  }
+
+  .whatsapp-tooltip {
+    position: absolute; right: 68px; top: 50%; transform: translateY(-50%);
+    background: var(--dark); color: var(--white);
+    font-size: 0.78rem; padding: 6px 12px; border-radius: 4px;
+    white-space: nowrap; opacity: 0; pointer-events: none;
+    transition: opacity 0.2s;
+    font-family: 'DM Sans';
+  }
+
+  .whatsapp-float:hover .whatsapp-tooltip { opacity: 1; }
+
+  /* ============ INSTAGRAM INTEGRATION PLACEHOLDER ============ */
+  .insta-section {
+    padding: 4rem 5%;
+    background: var(--cream);
+    text-align: center;
+  }
+
+  .insta-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px; margin-top: 2rem;
+  }
+
+  @media (max-width: 768px) { .insta-grid { grid-template-columns: repeat(3, 1fr); } }
+
+  .insta-cell {
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, #f0e8d5, #e0d0b0);
+    border-radius: 4px; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; color: rgba(92,74,42,0.3);
+    cursor: pointer; transition: all 0.3s;
+    border: 1px solid var(--border);
+  }
+
+  .insta-cell:hover { transform: scale(1.03); opacity: 0.85; }
+
+  .insta-note {
+    font-size: 0.8rem; color: var(--muted); margin-top: 1rem;
+    font-style: italic;
+  }
+  /* ============ END INSTAGRAM ============ */
+
+  /* ===== SEO BLOG/UPDATES ===== */
+  .blog-section { padding: 5rem 5%; background: var(--white); }
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem; margin-top: 2rem;
+  }
+
+  .blog-card {
+    border: 1px solid var(--border); border-radius: 4px;
+    overflow: hidden; transition: all 0.3s;
+  }
+
+  .blog-card:hover { transform: translateY(-3px); }
+
+  .blog-img {
+    height: 180px;
+    background: linear-gradient(135deg, #2E200A, #C9A84C);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem; color: rgba(255,255,255,0.3);
+  }
+
+  .blog-body { padding: 1.4rem; }
+  .blog-tag { font-size: 0.72rem; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.4rem; }
+  .blog-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--dark); margin-bottom: 0.6rem; line-height: 1.4; }
+  .blog-excerpt { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate { animation: fadeUp 0.7s ease forwards; }
+
+  /* Rating badge */
+  .rating-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--gold); color: var(--dark);
+    padding: 6px 14px; border-radius: 2px;
+    font-weight: 600; font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <a href="#" class="logo" onclick="showPage('home')">
+    Cash & Carry
+    <span>Est. · Washermanpet, Chennai</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+    <li><a onclick="showPage('collections')" id="nav-collections">Collections</a></li>
+    <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+    <li><a onclick="showPage('contact')" id="nav-contact" class="nav-cta">Visit Us</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ============ WHATSAPP FLOAT BUTTON ============ -->
+<!-- Replace 918056191252 with your WhatsApp number -->
+<a href="https://wa.me/918056191252?text=Hi%20Cash%20%26%20Carry!%20I%20want%20to%20know%20about%20your%20collections."
+   class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  💬
+  <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+</a>
+<!-- ============ END WHATSAPP ============ -->
+
+
+<!-- ================================================ -->
+<!--                   HOME PAGE                      -->
+<!-- ================================================ -->
+<div class="page active" id="page-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="star">★</span> 4.5 Rated · 900+ Happy Customers
+      </div>
+      <h1>Where Style Meets <em>Affordable</em> Elegance</h1>
+      <p>Chennai's most loved clothing destination since years. Kids wear, women's fashion, branded items & export surplus — all under one roof at unbeatable prices.</p>
+      <div class="hero-btns">
+        <a onclick="showPage('collections')" class="btn-primary">Browse Collections</a>
+        <a onclick="showPage('contact')" class="btn-outline">Find Our Store</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">4.5★</div>
+          <div class="stat-lbl">Google Rating</div>
+        </div>
+        <div>
+          <div class="stat-num">900+</div>
+          <div class="stat-lbl">Reviews</div>
+        </div>
+        <div>
+          <div class="stat-num">1000+</div>
+          <div class="stat-lbl">Products</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-image-placeholder">
+        <span class="img-icon">👗</span>
+        <span>Add Store Photo Here</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title">Shop by Category</h2>
+    <p class="section-sub">From adorable kids wear to elegant women's fashion — we carry it all at prices that make you smile.</p>
+    <div class="cat-grid">
+      <div class="cat-card" onclick="filterProducts('kids')">
+        <div class="cat-icon">👶</div>
+        <div class="cat-name">Kids Collection</div>
+        <div class="cat-count">Top Seller · 100+ styles</div>
+      </div>
+      <div class="cat-card" onclick="filterProducts('women')">
+        <div class="cat-icon">👗</div>
+        <div class="cat-name">Women's Wear</div>
+        <div class="cat-count">Dresses · Kurtas · More</div>
+      </div>
+      <div class="cat-card" onclick="filterProducts('men')">
+        <div class="cat-icon">👔</div>
+        <div class="cat-name">Men's Wear</div>
+        <div class="cat-count">Jeans · Tracks · Shirts</div>
+      </div>
+      <div class="cat-card" onclick="filterProducts('branded')">
+        <div class="cat-icon">🏷️</div>
+        <div class="cat-name">Branded Items</div>
+        <div class="cat-count">Premium Labels</div>
+      </div>
+      <div class="cat-card" onclick="filterProducts('export')">
+        <div class="cat-icon">📦</div>
+        <div class="cat-name">Export Surplus</div>
+        <div class="cat-count">International Quality</div>
+      </div>
+      <div class="cat-card" onclick="filterProducts('plus')">
+        <div class="cat-icon">✨</div>
+        <div class="cat-name">Plus Size</div>
+        <div class="cat-count">All sizes welcome</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="feature">
+      <div class="feature-icon">💎</div>
+      <h4>Premium Quality</h4>
+      <p>Curated products that meet the highest standards without the premium price tag.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">💰</div>
+      <h4>Best Prices</h4>
+      <p>We negotiate directly so you get the most affordable prices in Chennai.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">😊</div>
+      <h4>Friendly Staff</h4>
+      <p>Our team, including Jaya, is always ready to help you find the perfect outfit.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🏪</div>
+      <h4>Huge Collection</h4>
+      <p>Over 1,000 styles across every category, restocked regularly with new arrivals.</p>
+    </div>
+  </section>
+
+  <!-- Instagram Feed Placeholder -->
+  <section class="insta-section">
+    <p class="section-label">Follow Us</p>
+    <h2 class="section-title">@cashcarrychennai</h2>
+    <!-- ============ INSTAGRAM INTEGRATION ============ -->
+    <!-- To connect: Use Instagram Basic Display API or embed tool like Behold.so -->
+    <!-- Replace the placeholder cells below with real feed once connected -->
+    <div class="insta-grid">
+      <div class="insta-cell">👗</div>
+      <div class="insta-cell">👶</div>
+      <div class="insta-cell">🏷️</div>
+      <div class="insta-cell">✨</div>
+      <div class="insta-cell">📦</div>
+      <div class="insta-cell">👔</div>
+    </div>
+    <p class="insta-note">📸 Instagram feed integration — connect your account to show live posts here</p>
+    <!-- ============ END INSTAGRAM ============ -->
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews">
+    <p class="section-label">What People Say</p>
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Wonderful shopping experience. Great collection of dresses and very reasonably priced. Jaya was extremely polite and helpful."</p>
+        <p class="reviewer">Saranya Rajesh</p>
+        <p class="reviewer-time">7 months ago · Google Review</p>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Very good collections and friendly staff — best family shopping experience! The kids section is especially amazing."</p>
+        <p class="reviewer">Verified Customer</p>
+        <p class="reviewer-time">Recent · Google Review</p>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Nice collection and quality with best price especially for kids. Affordable price, good quality clothes — highly recommend!"</p>
+        <p class="reviewer">Sartaj Ahmed</p>
+        <p class="reviewer-time">2 months ago · Google Review</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO Blog Section -->
+  <section class="blog-section">
+    <p class="section-label">Style Tips & Updates</p>
+    <h2 class="section-title">From Our Store</h2>
+    <p class="section-sub">Stay updated with latest arrivals, styling tips, and store news.</p>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-img">👗</div>
+        <div class="blog-body">
+          <p class="blog-tag">Kids Fashion</p>
+          <h3 class="blog-title">Top 5 Kids Outfits for Back to School Season</h3>
+          <p class="blog-excerpt">Discover the most popular kids fashion picks for Chennai's school season at unbeatable prices.</p>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img">🏷️</div>
+        <div class="blog-body">
+          <p class="blog-tag">Branded Items</p>
+          <h3 class="blog-title">How to Spot Quality Export Surplus Clothing</h3>
+          <p class="blog-excerpt">Your guide to understanding export surplus quality and why Cash & Carry sources only the best.</p>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img">✨</div>
+        <div class="blog-body">
+          <p class="blog-tag">Style Guide</p>
+          <h3 class="blog-title">Plus Size Fashion: Style Tips for Every Body</h3>
+          <p class="blog-excerpt">Fashion is for everyone. Explore our inclusive collection designed for all body types.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+
+<!-- ================================================ -->
+<!--               COLLECTIONS PAGE                   -->
+<!-- ================================================ -->
+<div class="page" id="page-collections">
+
+  <div class="collections-hero">
+    <p class="section-label" style="color:var(--gold-light)">Our Products</p>
+    <h1 style="color:white;">Full Collections</h1>
+    <p>Explore everything we carry — from kids wear to export surplus</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterBtns(this,'all')">All</button>
+    <button class="filter-btn" onclick="filterBtns(this,'kids')">Kids</button>
+    <button class="filter-btn" onclick="filterBtns(this,'women')">Women</button>
+    <button class="filter-btn" onclick="filterBtns(this,'men')">Men</button>
+    <button class="filter-btn" onclick="filterBtns(this,'branded')">Branded</button>
+    <button class="filter-btn" onclick="filterBtns(this,'export')">Export Surplus</button>
+    <button class="filter-btn" onclick="filterBtns(this,'plus')">Plus Size</button>
+  </div>
+
+  <section class="products-section">
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card" data-cat="kids">
+        <div class="product-img">
+          <div class="product-img-placeholder">👶<span>Kids Wear</span></div>
+          <span class="product-badge">Best Seller</span>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Kids Collection</p>
+          <h3 class="product-name">Girls Frock Set — Summer Edition</h3>
+          <p class="product-price"><span class="original">₹899</span>₹499</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="women">
+        <div class="product-img">
+          <div class="product-img-placeholder">👗<span>Women's</span></div>
+          <span class="product-badge new">New Arrival</span>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Women's Wear</p>
+          <h3 class="product-name">Elegant Printed Kurti</h3>
+          <p class="product-price">₹650</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="men">
+        <div class="product-img">
+          <div class="product-img-placeholder">👔<span>Men's</span></div>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Men's Wear</p>
+          <h3 class="product-name">Slim Fit Denim Jeans</h3>
+          <p class="product-price"><span class="original">₹1,299</span>₹799</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="branded">
+        <div class="product-img">
+          <div class="product-img-placeholder">🏷️<span>Branded</span></div>
+          <span class="product-badge">Premium</span>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Branded Items</p>
+          <h3 class="product-name">Premium Brand Track Pants</h3>
+          <p class="product-price">₹1,200</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="export">
+        <div class="product-img">
+          <div class="product-img-placeholder">📦<span>Export</span></div>
+          <span class="product-badge">Export Quality</span>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Export Surplus</p>
+          <h3 class="product-name">International Quality Shirt</h3>
+          <p class="product-price"><span class="original">₹1,800</span>₹950</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="kids">
+        <div class="product-img">
+          <div class="product-img-placeholder">🧒<span>Boys</span></div>
+          <span class="product-badge">Best Seller</span>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Kids Collection</p>
+          <h3 class="product-name">Boys T-shirt & Shorts Set</h3>
+          <p class="product-price">₹399</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="plus">
+        <div class="product-img">
+          <div class="product-img-placeholder">✨<span>Plus Size</span></div>
+          <span class="product-badge new">New</span>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Plus Size</p>
+          <h3 class="product-name">Flowy Maxi Dress — All Sizes</h3>
+          <p class="product-price">₹899</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="women">
+        <div class="product-img">
+          <div class="product-img-placeholder">👘<span>Women's</span></div>
+        </div>
+        <div class="product-info">
+          <p class="product-cat">Women's Wear</p>
+          <h3 class="product-name">Ethnic Saree Set</h3>
+          <p class="product-price"><span class="original">₹2,100</span>₹1,400</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Add product note -->
+    <p style="text-align:center; margin-top:2.5rem; color:var(--muted); font-size:0.85rem; font-style:italic;">
+      📸 Product images coming soon — visit our store or WhatsApp us for latest stock photos
+    </p>
+  </section>
+
+</div>
+
+
+<!-- ================================================ -->
+<!--                  ABOUT PAGE                      -->
+<!-- ================================================ -->
+<div class="page" id="page-about">
+
+  <div class="about-section">
+    <div class="about-img-block">
+      🏪
+      <span>Store Photo Here</span>
+      <div class="corner tl"></div>
+      <div class="corner br"></div>
+    </div>
+    <div class="about-content">
+      <p class="section-label">Our Story</p>
+      <h2>Chennai's Favourite <br>Clothing Destination</h2>
+      <p>Cash & Carry has grown to become one of Washermanpet's most trusted clothing stores, serving thousands of families across Chennai with quality garments at genuinely affordable prices.</p>
+      <p>Located in the heart of Aman Complex on MC Road, we have built our reputation on honest pricing, consistent quality, and a team that genuinely cares about your shopping experience.</p>
+      <ul class="about-list">
+        <li>4.5 star rated with over 900 genuine Google reviews</li>
+        <li>Wide range — kids, women, men, plus size & branded</li>
+        <li>Export surplus & international quality garments</li>
+        <li>Friendly, patient and helpful staff always ready to assist</li>
+        <li>Open daily — conveniently located in Washermanpet</li>
+      </ul>
+      <div style="display:flex; gap:1rem; margin-top:2rem; flex-wrap:wrap;">
+        <div class="rating-badge">★ 4.5 Google Rating</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; background:rgba(201,168,76,0.1); border:1px solid var(--border); padding:6px 14px; border-radius:2px; font-size:0.9rem; color:var(--mid);">
+          900+ Reviews
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="team-section">
+    <p class="section-label">Our Team</p>
+    <h2 class="section-title">The People Behind the Counter</h2>
+    <p class="section-sub">Our friendly team is what makes Cash & Carry special. They're patient, knowledgeable, and always happy to help you find the perfect outfit.</p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; max-width:700px; margin:0 auto;">
+      <div style="background:rgba(201,168,76,0.08); border:1px solid rgba(201,168,76,0.2); border-radius:4px; padding:2rem; text-align:center;">
+        <div style="font-size:3rem; margin-bottom:1rem;">👩‍💼</div>
+        <p style="color:var(--gold); font-family:'Playfair Display',serif; font-size:1.2rem; margin-bottom:0.3rem;">Jaya</p>
+        <p style="color:rgba(255,255,255,0.45); font-size:0.82rem;">Customer Favourite · Known for patience & warmth</p>
+      </div>
+      <div style="background:rgba(201,168,76,0.08); border:1px solid rgba(201,168,76,0.2); border-radius:4px; padding:2rem; text-align:center;">
+        <div style="font-size:3rem; margin-bottom:1rem;">🧑‍💼</div>
+        <p style="color:var(--gold); font-family:'Playfair Display',serif; font-size:1.2rem; margin-bottom:0.3rem;">Our Team</p>
+        <p style="color:rgba(255,255,255,0.45); font-size:0.82rem;">Always ready to assist · Add your team photos here</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+
+<!-- ================================================ -->
+<!--                 CONTACT PAGE                     -->
+<!-- ================================================ -->
+<div class="page" id="page-contact">
+
+  <section class="contact-section">
+    <div class="contact-info">
+      <p class="section-label">Find Us</p>
+      <h2>Visit Cash & Carry</h2>
+      <p>We are open every day and would love to see you in store. Come browse our full collection in person.</p>
+
+      <div class="contact-detail">
+        <div class="detail-icon">📍</div>
+        <div>
+          <p class="detail-label">Address</p>
+          <p class="detail-val">Aman Complex, 14/2, MC Road, Singara Garden, Washermanpet, Chennai – 600021</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="detail-icon">📞</div>
+        <div>
+          <p class="detail-label">Phone</p>
+          <p class="detail-val"><a href="tel:08056191252" style="color:var(--dark);text-decoration:none;">080561 91252</a></p>
+        </div>
+      </div>
+
+      <!-- ============ WHATSAPP LINK ============ -->
+      <div class="contact-detail">
+        <div class="detail-icon">💬</div>
+        <div>
+          <p class="detail-label">WhatsApp</p>
+          <a href="https://wa.me/918056191252?text=Hi!%20I%20want%20to%20know%20about%20your%20collections"
+             target="_blank" style="color:var(--gold);text-decoration:none;font-weight:500;">
+            Chat with us on WhatsApp →
+          </a>
+        </div>
+      </div>
+      <!-- ============ END WHATSAPP ============ -->
+
+      <!-- ============ INSTAGRAM LINK (REPLACE WITH REAL HANDLE) ============ -->
+      <div class="contact-detail">
+        <div class="detail-icon">📸</div>
+        <div>
+          <p class="detail-label">Instagram</p>
+          <a href="https://instagram.com/YOUR_HANDLE_HERE"
+             target="_blank" style="color:var(--gold);text-decoration:none;font-weight:500;">
+            @YourInstagramHandle — Follow for new arrivals →
+          </a>
+        </div>
+      </div>
+      <!-- ============ END INSTAGRAM ============ -->
+
+      <div class="contact-detail">
+        <div class="detail-icon">🕐</div>
+        <div>
+          <p class="detail-label">Store Hours</p>
+          <p class="detail-val">Open Daily · Closes 10:00 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CRM CONTACT FORM ============ -->
+    <!-- Connect this form to HubSpot / Zoho / any CRM via form action or Zapier webhook -->
+    <div class="contact-form">
+      <h3 class="form-title">Send Us a Message</h3>
+      <p class="form-sub">Ask about stock, prices, or bulk orders — we'll get back to you.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" id="cf-name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX" id="cf-phone">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com" id="cf-email">
+      </div>
+
+      <div class="form-group">
+        <label>What are you interested in?</label>
+        <select id="cf-interest">
+          <option value="">Select category</option>
+          <option>Kids Collection</option>
+          <option>Women's Wear</option>
+          <option>Men's Wear</option>
+          <option>Branded Items</option>
+          <option>Export Surplus</option>
+          <option>Bulk / Wholesale Order</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea placeholder="Tell us what you're looking for..." id="cf-message"></textarea>
+      </div>
+
+      <button class="btn-primary" onclick="submitForm()" style="width:100%;">Send Message</button>
+      <p class="form-note">* We typically respond within a few hours. You can also WhatsApp us for faster replies.</p>
+
+      <div id="form-success" style="display:none; margin-top:1rem; padding:12px; background:rgba(37,167,66,0.1); border:1px solid rgba(37,167,66,0.3); border-radius:2px; color:#1a7a30; font-size:0.85rem; text-align:center;">
+        ✅ Message received! We'll get back to you soon.
+      </div>
+    </div>
+    <!-- ============ END CRM FORM ============ -->
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <!-- ============ GOOGLE MAPS EMBED ============ -->
+    <!-- Replace the iframe src with your actual Google Maps embed URL -->
+    <!-- Get it from: maps.google.com → Share → Embed a map → Copy HTML -->
+    <div class="map-embed">
+      <div class="map-icon">🗺️</div>
+      <p>Aman Complex, 14/2, MC Road, Washermanpet, Chennai</p>
+      <a href="https://maps.google.com/?q=Cash+and+Carry+Washermanpet+Chennai"
+         target="_blank" class="btn-primary" style="margin-top:1rem; font-size:0.82rem;">
+        Open in Google Maps →
+      </a>
+      <!-- Replace div above with: <iframe src="YOUR_GOOGLE_MAPS_EMBED_URL" width="100%" height="350" frameborder="0" allowfullscreen></iframe> -->
+    </div>
+    <!-- ============ END MAP ============ -->
+  </section>
+
+</div>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo" onclick="showPage('home')">Cash & Carry</a>
+      <p>Chennai's most loved clothing store. Great collection, honest prices, and a team that genuinely cares.</p>
+      <!-- ============ SOCIAL MEDIA LINKS ============ -->
+      <div class="social-links">
+        <a href="https://instagram.com/YOUR_HANDLE" target="_blank" class="social-link" aria-label="Instagram">📸</a>
+        <a href="https://wa.me/918056191252" target="_blank" class="social-link" aria-label="WhatsApp">💬</a>
+        <a href="https://facebook.com/YOUR_PAGE" target="_blank" class="social-link" aria-label="Facebook">👤</a>
+      </div>
+      <!-- ============ END SOCIAL LINKS ============ -->
+    </div>
+    <div class="footer-col">
+      <h5>Shop</h5>
+      <ul>
+        <li><a onclick="filterProducts('kids')">Kids Collection</a></li>
+        <li><a onclick="filterProducts('women')">Women's Wear</a></li>
+        <li><a onclick="filterProducts('men')">Men's Wear</a></li>
+        <li><a onclick="filterProducts('branded')">Branded Items</a></li>
+        <li><a onclick="filterProducts('export')">Export Surplus</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Store</h5>
+      <ul>
+        <li><a onclick="showPage('about')">About Us</a></li>
+        <li><a onclick="showPage('contact')">Contact</a></li>
+        <li><span>Reviews</span></li>
+        <li><span>Bulk Orders</span></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><span>080561 91252</span></li>
+        <li><span>Washermanpet, Chennai</span></li>
+        <li><span>Open Daily till 10 PM</span></li>
+        <li><a href="https://wa.me/918056191252" target="_blank">WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Cash & Carry, Chennai. All rights reserved.</p>
+    <p style="color:rgba(255,255,255,0.2);">
+      <!-- SEO: Schema markup, sitemap & robots.txt to be added -->
+      Aman Complex, 14/2, MC Road, Washermanpet, Chennai 600021
+    </p>
+  </div>
+</footer>
+
+<!-- ============ STRUCTURED DATA FOR SEO (JSON-LD) ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Cash & Carry",
+  "description": "Premium clothing store in Washermanpet, Chennai offering kids wear, women's fashion, branded items and export surplus at affordable prices.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Aman Complex, 14/2, MC Road, Singara Garden, Washermanpet",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "600021",
+    "addressCountry": "IN"
+  },
+  "telephone": "+918056191252",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "900"
+  },
+  "openingHours": "Mo-Su 09:00-22:00",
+  "priceRange": "₹"
+}
+</script>
+<!-- ============ END STRUCTURED DATA ============ -->
+
+<script>
+  function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    document.getElementById('page-' + id).classList.add('active');
+    document.getElementById('nav-' + id).classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    // Close mobile menu
+    document.getElementById('navLinks').classList.remove('open');
+  }
+
+  function filterProducts(cat) {
+    showPage('collections');
+    setTimeout(() => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      const cards = document.querySelectorAll('.product-card');
+      cards.forEach(c => {
+        c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'block' : 'none';
+      });
+    }, 300);
+  }
+
+  function filterBtns(btn, cat) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cards = document.querySelectorAll('.product-card');
+    cards.forEach(c => {
+      c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'block' : 'none';
+    });
+  }
+
+  function submitForm() {
+    const name = document.getElementById('cf-name').value;
+    const phone = document.getElementById('cf-phone').value;
+    if (!name || !phone) { alert('Please fill in your name and phone number.'); return; }
+
+    // ============ CRM INTEGRATION POINT ============
+    // Replace the alert below with your actual CRM submission
+    // Option 1 — HubSpot: Use HubSpot Forms API
+    // Option 2 — Zapier: POST to your Zapier webhook URL
+    // Option 3 — EmailJS: Use EmailJS free service
+    // Example fetch:
+    // fetch('YOUR_ZAPIER_WEBHOOK_URL', { method: 'POST', body: JSON.stringify({name, phone, ...}) })
+    // ============ END CRM POINT ============
+
+    document.getElementById('form-success').style.display = 'block';
+    document.getElementById('cf-name').value = '';
+    document.getElementById('cf-phone').value = '';
+    document.getElementById('cf-email').value = '';
+    document.getElementById('cf-message').value = '';
+  }
+
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+</script>
+
+</body>
+</html>
